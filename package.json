@@ -1,0 +1,20 @@
+{
+  "name": "mawaqit-athkar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:web": "node scripts/build-web.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "6.2.1",
+    "@capacitor/app": "6.0.2",
+    "@capacitor/cli": "6.2.1",
+    "@capacitor/core": "6.2.1",
+    "@capacitor/local-notifications": "6.1.2",
+    "@fontsource/amiri": "5.1.0",
+    "@fontsource/ibm-plex-sans-arabic": "5.1.0",
+    "adhan": "4.4.3",
+    "esbuild": "0.21.5"
+  }
+}
